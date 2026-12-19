@@ -1,0 +1,7 @@
+# Apple's fonts and disk images are not ours to publish. The script downloads them.
+*.otf
+*.ttf
+*.dmg
+*.pkg
+*.woff
+*.woff2
